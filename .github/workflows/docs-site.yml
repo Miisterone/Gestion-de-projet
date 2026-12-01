@@ -39,7 +39,7 @@ jobs:
           cp .github/pages/api.html site/api/index.html
           cp .github/pages/index.html site/index.html
 
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: site
 
